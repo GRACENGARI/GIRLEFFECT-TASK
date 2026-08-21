@@ -1,0 +1,23 @@
+# Environment — contains API keys, never commit this
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+
+# Virtual environment
+venv/
+.venv/
+
+# FAISS index — auto-rebuilt on first run
+vectorstore/faiss_index/
+
+# Test scripts
+test_*.py
+check_*.py
+
+# OS
+.DS_Store
+Thumbs.db

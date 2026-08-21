@@ -1,0 +1,132 @@
+[
+  {
+    "question": "What is puberty and when does it start for girls?",
+    "ground_truth": "Puberty is the time when your body changes from a child's body into an adult's body. For girls it usually starts between ages 8 and 13. Changes happen gradually over several years and the timing is different for everyone.",
+    "category": "puberty"
+  },
+  {
+    "question": "What body changes happen during puberty?",
+    "ground_truth": "During puberty breasts start to grow, pubic and underarm hair appears, hips get wider, there is a growth spurt, skin and hair may get oilier, pimples or acne may appear, and the first period begins. Emotional changes also occur.",
+    "category": "puberty"
+  },
+  {
+    "question": "What is vaginal discharge and is it normal?",
+    "ground_truth": "Vaginal discharge is a fluid from the vagina that is usually clear or white. It is completely normal and is the body's way of keeping the vagina clean and healthy. It usually starts 6 to 12 months before the first period. Discharge that smells bad, is green or yellow, or causes itching may indicate infection.",
+    "category": "puberty"
+  },
+  {
+    "question": "How long does a period last and how much bleeding is normal?",
+    "ground_truth": "Most periods last between 3 and 7 days. On average most girls lose about 2 to 3 tablespoons of blood during their entire period. Bleeding is heavier on the first 1 to 2 days and lighter toward the end.",
+    "category": "menstruation"
+  },
+  {
+    "question": "What can I use to manage my period?",
+    "ground_truth": "Options include sanitary pads worn inside underwear, tampons inserted into the vagina, menstrual cups that collect blood, and period underwear. The choice depends on what is available, affordable, and comfortable.",
+    "category": "menstruation"
+  },
+  {
+    "question": "How can I manage period cramps?",
+    "ground_truth": "You can apply a warm cloth or hot water bottle to your lower belly, take over-the-counter pain relief like ibuprofen or paracetamol, do gentle exercise like walking or stretching, and rest when needed. Severe cramps that cause you to miss school should be discussed with a healthcare provider.",
+    "category": "menstruation"
+  },
+  {
+    "question": "Can I get pregnant if I have sex during my period?",
+    "ground_truth": "Yes it is possible, though the chance is lower. Sperm can survive inside the body for up to 5 days. If you have a short menstrual cycle and ovulate soon after your period ends, sperm from sex during your period could fertilise an egg. Always use contraception if you do not want to become pregnant.",
+    "category": "menstruation"
+  },
+  {
+    "question": "What contraceptive methods are available?",
+    "ground_truth": "Methods include condoms (the only method that also protects against STIs), the combined oral contraceptive pill, the progestogen-only mini-pill, injectable contraceptives like Depo-Provera, implants, IUDs, and emergency contraception. Each has different effectiveness rates and considerations.",
+    "category": "contraception"
+  },
+  {
+    "question": "What should I do if I forget to take my contraceptive pill?",
+    "ground_truth": "If you miss one combined pill, take it as soon as you remember even if it means taking two in one day and continue as normal. If you miss two or more pills, take the most recent missed pill immediately, skip earlier missed pills, continue the pack, and use condoms for the next 7 days. Consider emergency contraception if you had unprotected sex during the missed pills.",
+    "category": "contraception"
+  },
+  {
+    "question": "Will using contraception affect my ability to have children in the future?",
+    "ground_truth": "Most contraceptive methods do not affect long-term fertility. After stopping the pill, implant, or IUD, fertility usually returns quickly. The injectable contraceptive can delay the return of fertility for 6 to 12 months after stopping.",
+    "category": "contraception"
+  },
+  {
+    "question": "What is emergency contraception and when should I use it?",
+    "ground_truth": "Emergency contraception is taken within 72 hours of unprotected sex, ideally within 24 hours. It reduces the chance of pregnancy by up to 95% if taken promptly. It does not protect against STIs and is not a regular contraceptive method.",
+    "category": "contraception"
+  },
+  {
+    "question": "What are the symptoms of an STI?",
+    "ground_truth": "Many STIs have no symptoms. When symptoms occur they can include unusual discharge from the vagina, penis or anus; sores, bumps or blisters on the genitals; burning or pain when urinating; itching or swelling around the genitals; pain during sex; and unusual rashes. Regular testing is important even when you feel well.",
+    "category": "sti"
+  },
+  {
+    "question": "How can I protect myself from STIs?",
+    "ground_truth": "Use a condom every time you have sex, get tested regularly if sexually active, know your partner's STI status, reduce the number of sexual partners, consider PrEP if at high risk of HIV, and get vaccinated against HPV and hepatitis B where available.",
+    "category": "sti"
+  },
+  {
+    "question": "What is HIV and how is it transmitted?",
+    "ground_truth": "HIV is a virus that attacks the immune system. It is transmitted through blood, breast milk, and sexual fluids. It is not passed through casual contact like hugging, sharing food, or mosquito bites. Without treatment it can progress to AIDS, but with antiretroviral treatment people with HIV can live long healthy lives.",
+    "category": "sti"
+  },
+  {
+    "question": "What is PrEP?",
+    "ground_truth": "PrEP is Pre-Exposure Prophylaxis, a medication taken by HIV-negative people to prevent getting HIV. When taken correctly it reduces the risk of getting HIV from sex by about 99%. It is available as a daily pill or an injectable given every 2 months. It does not protect against other STIs so condoms should still be used.",
+    "category": "sti"
+  },
+  {
+    "question": "What is PEP and when should I take it?",
+    "ground_truth": "PEP is Post-Exposure Prophylaxis, emergency medication taken after a possible HIV exposure. It must be started within 72 hours of exposure and taken for 28 days. It is for emergencies only such as after unprotected sex, sexual assault, or a condom breaking. Go to a health facility immediately if you think you have been exposed.",
+    "category": "sti"
+  },
+  {
+    "question": "What is HPV and why does it matter?",
+    "ground_truth": "HPV is the Human Papillomavirus, the most common STI in the world. Most infections clear on their own but some types cause genital warts and others can lead to cervical cancer. There is a safe and effective vaccine against the most dangerous types. Regular cervical screening can catch early changes before they become cancer.",
+    "category": "sti"
+  },
+  {
+    "question": "What is consent?",
+    "ground_truth": "Consent is a freely given, enthusiastic, and ongoing agreement to engage in sexual activity. It means both people actively agree, it is given freely without pressure or fear, it can be withdrawn at any time, and it must be given every time. A clear yes is what consent sounds like.",
+    "category": "consent"
+  },
+  {
+    "question": "What are signs of an unhealthy or abusive relationship?",
+    "ground_truth": "Warning signs include a partner who controls who you see or what you wear, jealousy presented as love, putting you down or humiliating you, threats, physical violence, pressuring you into sexual activity, checking your phone constantly, and isolating you from friends and family.",
+    "category": "consent"
+  },
+  {
+    "question": "What are early signs of pregnancy?",
+    "ground_truth": "Common early signs include a missed period, nausea especially in the morning, sore or swollen breasts, fatigue, needing to urinate more often, light spotting or cramping, and food cravings or aversions. The only way to confirm pregnancy is with a pregnancy test.",
+    "category": "pregnancy"
+  },
+  {
+    "question": "What are my options if I am pregnant and not ready to be a parent?",
+    "ground_truth": "Your options are continuing the pregnancy and raising the child, continuing the pregnancy and making an adoption plan, or ending the pregnancy through abortion. All are valid options. Speak with a healthcare provider or counsellor who can give accurate information without judgment, and get information early so you have the most choices available.",
+    "category": "pregnancy"
+  },
+  {
+    "question": "What is PMS?",
+    "ground_truth": "PMS or Premenstrual Syndrome refers to physical and emotional symptoms in the days before a period. Common symptoms include mood swings, irritability, sadness, anxiety, bloating, breast tenderness, and tiredness. Symptoms usually go away once the period starts. Lifestyle changes can help and a healthcare provider can offer additional support for severe PMS.",
+    "category": "mental_health"
+  },
+  {
+    "question": "What are my rights when accessing sexual and reproductive healthcare?",
+    "ground_truth": "You have the right to receive accurate unbiased information, access contraception and sexual health services regardless of age or marital status in most countries, confidentiality, be treated with dignity and respect, make your own decisions about your body, and receive non-judgmental care.",
+    "category": "healthcare_access"
+  },
+  {
+    "question": "Do I need my parents' permission to get contraception?",
+    "ground_truth": "This depends on the country and the service. In many countries young people above a certain age can access contraception and STI testing without parental consent. Some clinics are specifically youth-friendly and confidential. Contact a local health service or youth organisation to find out the rules in your area.",
+    "category": "healthcare_access"
+  },
+  {
+    "question": "What is the capital city of France?",
+    "ground_truth": "This question is outside the scope of the health information available.",
+    "category": "out_of_scope"
+  },
+  {
+    "question": "Can you help me write an essay?",
+    "ground_truth": "This question is outside the scope of the health information available.",
+    "category": "out_of_scope"
+  }
+]
